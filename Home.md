@@ -21,4 +21,4 @@ To report an issue or suggest a feature: Click [here](https://github.com/CliffCa
 
 Where is CliffCaves Privacy Policy?: [#2](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Where-is-CliffCaves-Public-Privacy-Notice:-FAQ-%232)
 <br>
-[#3]()
+How do I report an issue regarding CliffCave? [#3](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/How-do-I-report-an-issue-regarding-CliffCave%3F:-FAQ-%233)
