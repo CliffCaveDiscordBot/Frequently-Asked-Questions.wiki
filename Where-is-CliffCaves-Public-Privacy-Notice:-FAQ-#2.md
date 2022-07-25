@@ -35,7 +35,7 @@ The only way you can stop your data from being stored is by kicking or banning C
 <br>
 6. How can I contact you if I have a concern regarding the bot?
 <br>
-You can contact me via creating an issue in [CliffCave Issue Tracker](https://github.com/CliffCaveDiscordBot/CliffCave-Issue-TrackerPublic/issues)
+You can contact me via creating an issue by following the link: https://github.com/CliffCaveDiscordBot/CliffCave-Issue-TrackerPublic/issues
 
 
 These are subject to change.
