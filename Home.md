@@ -18,7 +18,7 @@ To report an issue or suggest a feature: Click [here](https://github.com/CliffCa
 > **Frequently Asked Questions: **
 
  How do I invite CliffCave to my guild? [#1](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/What-is-the-invite-for-CliffCave%3F:-FAQ-%231)
-
+<br>
 Where is CliffCaves Privacy Policy?: [#2](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Where-is-CliffCaves-Public-Privacy-Notice:-FAQ-%232)
 <br>
 How do I report an issue regarding CliffCave? [#3](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/How-do-I-report-an-issue-regarding-CliffCave%3F:-FAQ-%233)
