@@ -1,11 +1,11 @@
 Welcome to the CliffCave Wiki Page! Here you can probably find the answer that you are looking for.
-\n
+<br>
 Here are a few useful links that are related to CliffCave:
-\n
+<br>
 To invite CliffCave to your server: Click [here](https://discord.com/api/oauth2/authorize?client_id=997984680492146808&permissions=122876504102&scope=bot%20applications.commands)
-\n
+<br>
 To report an issue or suggest a feature: Click [here](https://github.com/CliffCaveDiscordBot/CliffCave-Issue-TrackerPublic/issues/new/choose)
-
+<br>
 To see the FAQs click on one of the following links below:
-\n
+<br>
 How do I invite CliffCave to my guild? [#1]()
