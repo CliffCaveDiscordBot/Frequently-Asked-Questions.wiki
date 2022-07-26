@@ -22,4 +22,5 @@ To report an issue or suggest a feature: Click [here](https://github.com/CliffCa
 Where is CliffCaves Privacy Policy?: [#2](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Where-is-CliffCaves-Public-Privacy-Notice:-FAQ-%232)
 <br>
 How do I report an issue regarding CliffCave? [#3](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/How-do-I-report-an-issue-regarding-CliffCave%3F:-FAQ-%233)
+<br>
 I keep seeing "This command is outdated, please try again in a few minutes" [#4](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/I-keep-seeing-%22This-command-is-outdated,-please-try-again-in-a-few-minutes%22:-FAQ-%234)
