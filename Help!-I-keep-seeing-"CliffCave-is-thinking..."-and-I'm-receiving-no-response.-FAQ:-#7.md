@@ -7,7 +7,7 @@ Please see an example:
 
 There are many reasons why this is happening. Please read below to attempt to diagnose your issue.
 
-1. You've put a crazy amount of numbers (e.g _99999999999999999_ or _9898989898989_) into an option (e.g The time option in the timeout command). This would cause an [Integer overload](https://en.wikipedia.org/wiki/Integer_overflow) in Java which would crash the bot. As a, countermeasure Java has added a countermeasure that limits the number of numbers you may input. 
+1. You've put a crazy amount of numbers (e.g _99999999999999999_ or _9898989898989_) into an option (e.g The time option in the timeout command). This would cause an [Integer overload](https://en.wikipedia.org/wiki/Integer_overflow) in Java which would crash the bot. As a, countermeasure Java has added a limit that limits the number of numbers you may input. 
 
 2. Again, you've put a crazy amount of numbers (e.g, 999999999999) into the timeout command. We are not able to control this one since Discord's API has capped us at **28** days, per option (_SECONDS, MINUTES, HOURS, and DAYS_). This is equivalent to **670** hours.
 
