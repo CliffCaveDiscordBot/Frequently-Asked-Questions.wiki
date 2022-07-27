@@ -28,3 +28,5 @@ I keep seeing "This command is outdated, please try again in a few minutes" [#4]
 Is the source code available for CliffCave?: [#5](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Is-the-source-code-avaliable-for-CliffCave%3F:-FAQ-%235)
 <br>
 How do I ban a user from my guild with CliffCave?: [#6](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/How-do-I-ban-a-user-in-my-guild-with-CliffCave%3F:-FAQ-%236)
+<br>
+Help! I keep seeing "CliffCave is thinking..." and I'm receiving no response. [#7](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Help!-I-keep-seeing-%22CliffCave-is-thinking...%22-and-I'm-receiving-no-response.-FAQ:-%237)
