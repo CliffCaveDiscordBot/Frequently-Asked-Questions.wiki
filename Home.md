@@ -30,3 +30,5 @@ Is the source code available for CliffCave?: [#5](https://github.com/CliffCaveDi
 How do I ban a user from my guild with CliffCave?: [#6](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/How-do-I-ban-a-user-in-my-guild-with-CliffCave%3F:-FAQ-%236)
 <br>
 Help! I keep seeing "CliffCave is thinking..." and I'm receiving no response. [#7](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Help!-I-keep-seeing-%22CliffCave-is-thinking...%22-and-I'm-receiving-no-response.-FAQ:-%237)
+<br>
+Where do you host CliffCave? [#8](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Where-do-you-host-CliffCave%3F:-FAQ-%238)
