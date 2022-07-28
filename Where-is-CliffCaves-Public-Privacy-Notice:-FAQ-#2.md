@@ -1,5 +1,4 @@
-Please see below for CliffCaves Privacy Policy:
-
+> **Where is CliffCaves Public Privacy Notice**
 
 Privacy Notice:
 > 1. What data do you collect?
