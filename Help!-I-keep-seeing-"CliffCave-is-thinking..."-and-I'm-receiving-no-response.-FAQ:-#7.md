@@ -17,5 +17,6 @@ There are many reasons why this is happening. Please read below to attempt to di
 
 5. Finally, CliffCave is either **not online** or **has crashed** if you suspect this has happened, please create an issue in our [issue tracker](https://github.com/CliffCaveDiscordBot/CliffCave-Issue-TrackerPublic/issues/new/choose) and select URGENT Report.
 
+6. CliffCave has completed the command but has not registered a response. This is nothing to worry about, but do check if the command did do something - by checking the audit log. 
 
 Any other issues please create an issue in our [issue tracker](https://github.com/CliffCaveDiscordBot/CliffCave-Issue-TrackerPublic/issues/new/choose) and select Bug Report for CliffCave
