@@ -32,3 +32,4 @@ How do I ban a user from my guild with CliffCave?: [#6](https://github.com/Cliff
 Help! I keep seeing "CliffCave is thinking..." and I'm receiving no response. [#7](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Help!-I-keep-seeing-%22CliffCave-is-thinking...%22-and-I'm-receiving-no-response.-FAQ:-%237)
 <br>
 Where do you host CliffCave? [#8](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Where-do-you-host-CliffCave%3F:-FAQ-%238)
+I can't see some of the commands (e.g Ban, Kick, Timeout) in the list![#9](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/I-can't-see-some-of-the-commands-(e.g-Ban,-Kick,-Timeout)-in-the-list!:-FAQ-%239)
