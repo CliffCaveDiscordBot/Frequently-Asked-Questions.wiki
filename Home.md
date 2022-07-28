@@ -34,3 +34,5 @@ Help! I keep seeing "CliffCave is thinking..." and I'm receiving no response. [#
 Where do you host CliffCave? [#8](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/Where-do-you-host-CliffCave%3F:-FAQ-%238)
 <br>
 I can't see some of the commands (e.g Ban, Kick, Timeout) in the list! [#9](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/I-can't-see-some-of-the-commands-(e.g-Ban,-Kick,-Timeout)-in-the-list!:-FAQ-%239)
+<br>
+I NEED to reach you since it is a legitimate concern! [#10](https://github.com/CliffCaveDiscordBot/Frequently-Asked-Questions/wiki/I-NEED-to-reach-you-since-it-is-a-legitimate-concern:-FAQ-%2310)
